@@ -2,6 +2,6 @@ requests>=2.34.2,<3
 beautifulsoup4>=4.12.0
 feedparser>=6.0.0
 fake-useragent>=1.4.0
-htmldate>=1.6.0
+htmldate>=1.11.0
 rich>=13.7.0
 lxml>=6.2.1,<7
